@@ -1,0 +1,12 @@
+# Application
+OAUTH_ENABLED=true
+
+# Keycloak OIDC
+OAUTH_ISSUER=http://127.0.0.1:8080/realms/master
+
+# Client configuration
+OAUTH_CLIENT_ID=<client id here>
+OAUTH_CLIENT_SECRET=<client secret here>
+
+# Must match the registered callback URL
+OAUTH_REDIRECT_URI=http://127.0.0.1:8100/
